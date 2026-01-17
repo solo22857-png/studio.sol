@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassportCard Pay | Studio SOL</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --project-color: #06b6d4;
+            --project-gradient: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+        }
+
+        .project-hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--project-gradient);
+            position: relative;
+            overflow: hidden;
+            padding: var(--section-padding) var(--space-lg);
+        }
+
+        .project-hero-content {
+            text-align: center;
+            z-index: 1;
+            max-width: 800px;
+        }
+
+        .project-title-hero {
+            font-family: var(--font-display);
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 900;
+            color: var(--color-text);
+            margin-bottom: var(--space-lg);
+            line-height: 1.1;
+            overflow: visible;
+            padding-bottom: 0.2em;
+        }
+
+        .project-hero-desc {
+            font-family: var(--font-hebrew);
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.8;
+        }
+
+        .hero-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--space-lg);
+            margin-top: var(--space-2xl);
+        }
+
+        .hero-feature {
+            text-align: center;
+        }
+
+        .hero-feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--space-xs);
+        }
+
+        .hero-feature-text {
+            font-family: var(--font-hebrew);
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .project-info {
+            padding: var(--space-3xl) var(--space-lg);
+            background: var(--color-bg);
+        }
+
+        .project-info-grid {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-xl);
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xs);
+        }
+
+        .info-label {
+            font-family: var(--font-hebrew);
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .info-value {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            color: var(--color-text-light);
+        }
+
+        .project-section {
+            padding: var(--space-3xl) var(--space-lg);
+            background: var(--color-bg-light);
+        }
+
+        .section-title-project {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: var(--space-2xl);
+            text-align: center;
+        }
+
+        .app-showcase {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .app-showcase img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--space-lg);
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            padding: var(--space-xl);
+            background: var(--color-bg);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .feature-card-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--space-md);
+        }
+
+        .feature-card-title {
+            font-family: var(--font-hebrew);
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: var(--space-sm);
+            color: var(--color-text-light);
+        }
+
+        .feature-card-desc {
+            font-family: var(--font-hebrew);
+            font-size: 0.95rem;
+            color: var(--color-text-muted);
+            line-height: 1.6;
+        }
+
+        .nav-logo {
+            direction: ltr;
+            unicode-bidi: bidi-override;
+        }
+        
+        .nav-logo a {
+            direction: ltr;
+            display: inline-block;
+        }
+
+        .footer-logo {
+            direction: ltr;
+            unicode-bidi: bidi-override;
+            display: inline-block;
+        }
+
+        img {
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: crisp-edges;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">
+            <a href="index.html" dir="ltr">STUDIO SOL</a>
+        </div>
+        <div class="nav-menu-btn">
+            <span></span>
+            <span></span>
+        </div>
+        <a href="index.html#projects" class="nav-link" style="margin-right: auto;">← חזרה לפרויקטים</a>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="project-hero-content">
+            <h1 class="project-title-hero">PassportCard Pay</h1>
+            <p class="project-hero-desc">
+                פתרון תשלומים מתקדם המאפשר תשלומים מהירים ובטוחים בכל מקום
+            </p>
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">💳</div>
+                    <div class="hero-feature-text">תשלומים מהירים</div>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">🔒</div>
+                    <div class="hero-feature-text">אבטחה מתקדמת</div>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">📱</div>
+                    <div class="hero-feature-text">נוח ופשוט</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Info -->
+    <section class="project-info">
+        <div class="project-info-grid">
+            <div class="info-item">
+                <span class="info-label">לקוח</span>
+                <span class="info-value">PassportCard</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">קטגוריה</span>
+                <span class="info-value">Fintech</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">שנה</span>
+                <span class="info-value">2025</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">שירותים</span>
+                <span class="info-value">UX/UI Design, Branding</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Showcase -->
+    <section class="project-section">
+        <h2 class="section-title-project">App Showcase</h2>
+        <div class="app-showcase">
+            <img src="images/passportcard pay/PassportCard Pay.png" alt="PassportCard Pay App">
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="project-section" style="background: var(--color-bg);">
+        <h2 class="section-title-project">Features</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-card-icon">⚡</div>
+                <h3 class="feature-card-title">תשלומים מיידיים</h3>
+                <p class="feature-card-desc">תשלומים מהירים ובטוחים תוך שניות</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-card-icon">🛡️</div>
+                <h3 class="feature-card-title">אבטחה מתקדמת</h3>
+                <p class="feature-card-desc">הצפנה מתקדמת והגנה על המידע האישי</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-card-icon">📊</div>
+                <h3 class="feature-card-title">ניהול כספים</h3>
+                <p class="feature-card-desc">מעקב אחר הוצאות והכנסות בקלות</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-card-icon">🌍</div>
+                <h3 class="feature-card-title">תמיכה בינלאומית</h3>
+                <p class="feature-card-desc">תשלומים בכל מקום בעולם</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Images -->
+    <section class="project-section">
+        <div class="app-showcase">
+            <img src="images/passportcard pay/IMG_6744.PNG" alt="PassportCard Pay Feature 1" style="margin-bottom: var(--space-xl);">
+            <img src="images/passportcard pay/IMG_6742.PNG" alt="PassportCard Pay Feature 2">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wrapper">
+            <div class="footer-left">
+                <span class="footer-logo" dir="ltr">STUDIO SOL</span>
+                <span class="footer-tagline" dir="ltr">Powered by Love for Creativity</span>
+            </div>
+            <div class="footer-right">
+                <span class="footer-copyright">© 2025 Studio SOL. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

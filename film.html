@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Film Production | Studio SOL</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --project-color: #a855f7;
+            --project-gradient: linear-gradient(135deg, #a855f7 0%, #9333ea 100%);
+        }
+
+        .project-hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--project-gradient);
+            position: relative;
+            overflow: hidden;
+            padding: var(--section-padding) var(--space-lg);
+        }
+
+        .project-hero-content {
+            text-align: center;
+            z-index: 1;
+            max-width: 800px;
+        }
+
+        .project-title-hero {
+            font-family: var(--font-display);
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 900;
+            color: var(--color-text);
+            margin-bottom: var(--space-lg);
+            line-height: 1.1;
+        }
+
+        .project-hero-desc {
+            font-family: var(--font-hebrew);
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.8;
+        }
+
+        .project-info {
+            padding: var(--space-3xl) var(--space-lg);
+            background: var(--color-bg);
+        }
+
+        .project-info-grid {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-xl);
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xs);
+        }
+
+        .info-label {
+            font-family: var(--font-hebrew);
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .info-value {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            color: var(--color-text-light);
+        }
+
+        .project-section {
+            padding: var(--space-3xl) var(--space-lg);
+            background: var(--color-bg-light);
+        }
+
+        .section-title-project {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: var(--space-2xl);
+            text-align: center;
+        }
+
+        .film-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-lg);
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .film-item {
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .film-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .nav-logo {
+            direction: ltr;
+            unicode-bidi: bidi-override;
+        }
+        
+        .nav-logo a {
+            direction: ltr;
+            display: inline-block;
+        }
+
+        .footer-logo {
+            direction: ltr;
+            unicode-bidi: bidi-override;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">
+            <a href="index.html" dir="ltr">STUDIO SOL</a>
+        </div>
+        <div class="nav-menu-btn">
+            <span></span>
+            <span></span>
+        </div>
+        <a href="index.html#projects" class="nav-link" style="margin-right: auto;">← חזרה לפרויקטים</a>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="project-hero-content">
+            <h1 class="project-title-hero">Film Production</h1>
+            <p class="project-hero-desc">
+                יצירת תוכן וידאו איכותי ומרתק עבור מותגים וחברות
+            </p>
+        </div>
+    </section>
+
+    <!-- Project Info -->
+    <section class="project-info">
+        <div class="project-info-grid">
+            <div class="info-item">
+                <span class="info-label">קטגוריה</span>
+                <span class="info-value">Film Production</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">שנה</span>
+                <span class="info-value">2025</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">שירותים</span>
+                <span class="info-value">Video Production, Editing</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">פורמט</span>
+                <span class="info-value">4K, HD</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Film Gallery -->
+    <section class="project-section">
+        <h2 class="section-title-project">Film Gallery</h2>
+        <div class="film-gallery">
+            <div class="film-item">
+                <img src="images/Film/52ee3fbf-f6ab-43b5-aaea-3c4aa45edbb1.jpg" alt="Film Production 1">
+            </div>
+            <div class="film-item">
+                <img src="images/Film/52ee3fbf-f6ab-43b5-aaea-3c4aa45edbb1 2.jpg" alt="Film Production 2">
+            </div>
+            <div class="film-item">
+                <img src="images/Film/6f87ece8-d805-4226-b367-e9e929da0342.JPG" alt="Film Production 3">
+            </div>
+            <div class="film-item">
+                <img src="images/Film/daed22ad-cdba-461c-9bd9-006005f73111.JPG" alt="Film Production 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wrapper">
+            <div class="footer-left">
+                <span class="footer-logo" dir="ltr">STUDIO SOL</span>
+                <span class="footer-tagline" dir="ltr">Powered by Love for Creativity</span>
+            </div>
+            <div class="footer-right">
+                <span class="footer-copyright">© 2025 Studio SOL. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
